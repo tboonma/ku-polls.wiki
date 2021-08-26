@@ -1,0 +1,1 @@
+vision of the product (be realistic). You can copy material from the class Vision Statement, but improve it.
