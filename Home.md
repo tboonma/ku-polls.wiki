@@ -7,5 +7,7 @@ There are applications for this on the Internet, such as Google Forms and Survey
 Google Forms is clumsy and a returning visitor cannot see his previously submitted choices, but he can submit new choices if the form settings are set to allow it. Google Forms do not have a setting for automatic start and end date; the form creator must manually enable/disable responses.
 
 ## Pages
-[Requirements](../../wiki/Requirements)    
-[Vision Statement](../../wiki/Vision%20Statement)
+[[Requirements]]    
+[[Vision Statement]]    
+[[Iteration 1 Plan]]
+[[Iteration 2 Plan]]
