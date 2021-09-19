@@ -5,4 +5,4 @@
 5. The poll can be single, multiple, or description answer.
 6. Respondents can add other answer that not in the answer list and also able to change answer.
 7. Everyone can view the poll result and can be exported in CSV.
-8. During and after the poll ended, user cannot edit anything except only delete poll.
+8. After the poll is created, user cannot edit anything. But can only delete poll after ended.
